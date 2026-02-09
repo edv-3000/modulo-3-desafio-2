@@ -1,0 +1,59 @@
+* {
+    margin: 0;
+    padding: 0;
+    font-size: 20px;
+}
+
+header{
+    display: flex;
+    justify-content: center;
+}
+
+.main{
+    display: flex;
+    align-items: start;
+    justify-content: center;
+    text-align: center;
+    gap: 30px;
+}
+
+.card{
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+    align-items: center;
+    justify-content: center;
+}
+
+section{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+}
+
+a{  
+    text-align: center;
+    text-decoration: none;
+    height: 30px;
+    width: 100px;
+    font-size: 20px;
+    border-radius: 20%;
+    color: black;
+    border: solid 2px black;
+    background-color: rgb(204, 187, 187);
+    
+}
+button{
+    width: 100px;
+}
+
+#div{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    padding-top: 20px;
+    gap: 20px;
+}
